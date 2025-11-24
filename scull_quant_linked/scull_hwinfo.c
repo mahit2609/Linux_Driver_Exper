@@ -11,7 +11,7 @@
 #include <linux/mm.h>
 #include <linux/slab.h>
 
-/* Define quantum and qset sizes */
+/* Define quantum and qset sizes */ 
 #define SCULL_QUANTUM 4000
 #define SCULL_QSET    1000
 

@@ -1,4 +1,4 @@
-# Linux Character Driver Experiments 🧪
+# Linux Character Driver Experiments 
 
 ## About This Project
 
@@ -8,7 +8,7 @@ The driver, named `hwinfo`, is a simple character device that provides basic sys
 
 ---
 
-## Implementations Included 📚
+## Implementations Included 
 
 This repository contains two different implementations of the same `hwinfo` device to demonstrate different memory management techniques:
 
@@ -17,7 +17,7 @@ This repository contains two different implementations of the same `hwinfo` devi
 
 ---
 
-## How to Use ⚙️
+## How to Use 
 
 Follow these steps to compile and run the driver. The instructions will use the `scull_hwinfo.c` implementation as the example.
 
